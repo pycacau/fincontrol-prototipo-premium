@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FinControl | Dashboard Financeiro Responsivo</title>
+
+  <!-- Tailwind CSS exigido na atividade -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- CSS separado conforme regra da atividade -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!--
+    FINCONTROL
+    Uma única tela do projeto Fintech, com experiência adaptativa:
+    - Desktop/tablet: dashboard completo com sidebar, cards, gráfico visual e tabela.
+    - Mobile: interface redesenhada como app financeiro, com navegação inferior e layout simplificado.
+  -->
+
+  <main class="app-root">
+    <!-- DECORAÇÃO DE FUNDO -->
+    <div class="bg-orb bg-orb-one"></div>
+    <div class="bg-orb bg-orb-two"></div>
+    <div class="bg-orb bg-orb-three"></div>
+
+    <!-- ============================= -->
+    <!-- EXPERIÊNCIA DESKTOP / TABLET   -->
+    <!-- ============================= -->
+    <section class="desktop-experience">
+      <aside class="sidebar">
+        <div class="brand">
+          <div class="brand-icon">FC</div>
+          <div>
+            <strong>FinControl</strong>
+            <span>Controle financeiro</span>
+          </div>
+        </div>
+
+        <nav class="sidebar-nav">
+          <a class="active" href="#"><span>⌂</span> Dashboard</a>
+          <a href="#"><span>↕</span> Transações</a>
+          <a href="#"><span>◈</span> Categorias</a>
+          <a href="#"><span>▣</span> Bancos</a>
+          <a href="#"><span>◎</span> Relatórios</a>
+        </nav>
+
+        <div class="sidebar-card">
+          <p>Meta mensal</p>
+          <strong>72%</strong>
+          <span>Você está perto de bater sua meta de economia.</span>
+          <div class="mini-progress progress-72"><i></i></div>
+        </div>
+      </aside>
+
+      <section class="desktop-main">
+        <header class="topbar">
+          <div>
+            <p class="eyebrow">Visão geral</p>
+            <h1>Dashboard financeiro</h1>
+          </div>
+
+          <div class="topbar-actions">
+            <button class="ghost-button">Exportar</button>
+            <button class="primary-button">+ Nova transação</button>
+            <div class="profile-chip">
+              <div class="avatar">JS</div>
+              <div>
+                <span>João Silva</span>
+                <small>Conta pessoal</small>
+              </div>
+            </div>
+          </div>
+        </header>
+
+        <section class="hero-grid">
+          <article class="balance-panel">
+            <div class="panel-head">
+              <div>
+                <p class="eyebrow">Saldo disponível</p>
+                <h2>R$ 4.820,75</h2>
+              </div>
+              <span class="status-pill">Positivo</span>
+            </div>
+
+            <p class="balance-text">
+              Seu mês está saudável. O FinControl identificou redução de gastos variáveis e aumento de receitas recorrentes.
+            </p>
+
+            <div class="money-cards">
+              <div>
+                <span>Receitas</span>
+                <strong class="green">R$ 6.300,00</strong>
+              </div>
+              <div>
+                <span>Despesas</span>
+                <strong class="red">R$ 1.479,25</strong>
+              </div>
+              <div>
+                <span>Economia</span>
+                <strong class="blue">R$ 820,00</strong>
+              </div>
+            </div>
+          </article>
+
+          <article class="ai-panel">
+            <span class="spark">✦</span>
+            <p class="eyebrow">Insight inteligente</p>
+            <h3>Você pode economizar R$ 240 este mês</h3>
+            <p>
+              A categoria alimentação teve aumento nos últimos 7 dias. Reduzir pedidos por delivery pode melhorar sua meta mensal.
+            </p>
+            <button class="soft-button">Ver recomendação</button>
+          </article>
+        </section>
+
+        <section class="content-grid">
+          <article class="chart-card">
+            <div class="section-title">
+              <div>
+                <p class="eyebrow">Fluxo mensal</p>
+                <h3>Receitas x Despesas</h3>
+              </div>
+              <span>Maio/2026</span>
+            </div>
+
+            <div class="chart-bars" aria-label="Gráfico visual de fluxo mensal">
+              <div class="bar-group">
+                <i class="income bar-72"></i>
+                <i class="expense bar-35"></i>
+                <span>Sem 1</span>
+              </div>
+              <div class="bar-group">
+                <i class="income bar-55"></i>
+                <i class="expense bar-48"></i>
+                <span>Sem 2</span>
+              </div>
+              <div class="bar-group">
+                <i class="income bar-88"></i>
+                <i class="expense bar-42"></i>
+                <span>Sem 3</span>
+              </div>
+              <div class="bar-group">
+                <i class="income bar-64"></i>
+                <i class="expense bar-26"></i>
+                <span>Sem 4</span>
+              </div>
+            </div>
+
+            <div class="legend">
+              <span><i class="dot green-dot"></i> Receitas</span>
+              <span><i class="dot red-dot"></i> Despesas</span>
+            </div>
+          </article>
+
+          <article class="categories-card">
+            <div class="section-title">
+              <div>
+                <p class="eyebrow">Categorias</p>
+                <h3>Distribuição de gastos</h3>
+              </div>
+            </div>
+
+            <div class="category-list">
+              <div class="category-item">
+                <div><span class="cat-icon food">🍔</span><strong>Alimentação</strong></div>
+                <p>R$ 620</p>
+              </div>
+              <div class="progress-line progress-75"><i></i></div>
+
+              <div class="category-item">
+                <div><span class="cat-icon transport">🚗</span><strong>Transporte</strong></div>
+                <p>R$ 280</p>
+              </div>
+              <div class="progress-line progress-42"><i></i></div>
+
+              <div class="category-item">
+                <div><span class="cat-icon study">🎓</span><strong>Estudos</strong></div>
+                <p>R$ 410</p>
+              </div>
+              <div class="progress-line progress-58"><i></i></div>
+
+              <div class="category-item">
+                <div><span class="cat-icon home">🏠</span><strong>Casa</strong></div>
+                <p>R$ 168</p>
+              </div>
+              <div class="progress-line progress-28"><i></i></div>
+            </div>
+          </article>
+
+          <article class="transactions-card">
+            <div class="section-title">
+              <div>
+                <p class="eyebrow">Histórico</p>
+                <h3>Movimentações recentes</h3>
+              </div>
+              <button class="ghost-button small">Ver todas</button>
+            </div>
+
+            <div class="transaction-table">
+              <div class="transaction-line">
+                <div>
+                  <span class="tx-icon income-icon">↑</span>
+                  <div><strong>Projeto freelancer</strong><small>Receita • Serviços</small></div>
+                </div>
+                <strong class="green">+ R$ 1.200,00</strong>
+              </div>
+
+              <div class="transaction-line">
+                <div>
+                  <span class="tx-icon expense-icon">↓</span>
+                  <div><strong>Mercado</strong><small>Despesa • Alimentação</small></div>
+                </div>
+                <strong class="red">- R$ 186,70</strong>
+              </div>
+
+              <div class="transaction-line">
+                <div>
+                  <span class="tx-icon expense-icon">↓</span>
+                  <div><strong>Transporte</strong><small>Despesa • Mobilidade</small></div>
+                </div>
+                <strong class="red">- R$ 42,90</strong>
+              </div>
+
+              <div class="transaction-line">
+                <div>
+                  <span class="tx-icon income-icon">↑</span>
+                  <div><strong>Reembolso</strong><small>Receita • Banco</small></div>
+                </div>
+                <strong class="green">+ R$ 95,00</strong>
+              </div>
+            </div>
+          </article>
+
+          <article class="form-card">
+            <div class="section-title">
+              <div>
+                <p class="eyebrow">Cadastro rápido</p>
+                <h3>Nova movimentação</h3>
+              </div>
+            </div>
+
+            <form>
+              <label>
+                <span>Descrição</span>
+                <input type="text" value="Pagamento recebido" />
+              </label>
+
+              <div class="form-two">
+                <label>
+                  <span>Tipo</span>
+                  <select>
+                    <option>Receita</option>
+                    <option>Despesa</option>
+                  </select>
+                </label>
+
+                <label>
+                  <span>Valor</span>
+                  <input type="text" value="R$ 350,00" />
+                </label>
+              </div>
+
+              <label>
+                <span>Categoria</span>
+                <select>
+                  <option>Serviços</option>
+                  <option>Alimentação</option>
+                  <option>Transporte</option>
+                  <option>Estudos</option>
+                </select>
+              </label>
+
+              <button type="button" class="primary-button full">Registrar</button>
+            </form>
+          </article>
+        </section>
+      </section>
+    </section>
+
+    <!-- ============================= -->
+    <!-- EXPERIÊNCIA MOBILE APP         -->
+    <!-- ============================= -->
+    <section class="mobile-experience">
+      <header class="mobile-header">
+        <div>
+          <p>FinControl</p>
+          <h1>Olá, João</h1>
+        </div>
+        <div class="mobile-avatar">JS</div>
+      </header>
+
+      <section class="mobile-balance-card">
+        <div class="mobile-card-top">
+          <span>Saldo atual</span>
+          <button>•••</button>
+        </div>
+
+        <h2>R$ 4.820,75</h2>
+
+        <div class="mobile-balance-actions">
+          <button>+ Receita</button>
+          <button>- Despesa</button>
+        </div>
+      </section>
+
+      <section class="mobile-summary">
+        <article>
+          <span class="summary-icon income-bg">↑</span>
+          <p>Receitas</p>
+          <strong>R$ 6.300</strong>
+        </article>
+
+        <article>
+          <span class="summary-icon expense-bg">↓</span>
+          <p>Despesas</p>
+          <strong>R$ 1.479</strong>
+        </article>
+
+        <article>
+          <span class="summary-icon goal-bg">◎</span>
+          <p>Meta</p>
+          <strong>72%</strong>
+        </article>
+      </section>
+
+      <section class="mobile-ai-card">
+        <div>
+          <span>✦ Insight</span>
+          <h3>Economize mais este mês</h3>
+          <p>Reduza gastos em alimentação e melhore sua meta em até R$ 240.</p>
+        </div>
+        <button>Ver</button>
+      </section>
+
+      <section class="mobile-section">
+        <div class="mobile-section-title">
+          <h3>Categorias</h3>
+          <a href="#">Detalhes</a>
+        </div>
+
+        <div class="mobile-category-grid">
+          <article>
+            <span>🍔</span>
+            <strong>R$ 620</strong>
+            <p>Alimentação</p>
+          </article>
+
+          <article>
+            <span>🚗</span>
+            <strong>R$ 280</strong>
+            <p>Transporte</p>
+          </article>
+
+          <article>
+            <span>🎓</span>
+            <strong>R$ 410</strong>
+            <p>Estudos</p>
+          </article>
+
+          <article>
+            <span>🏠</span>
+            <strong>R$ 168</strong>
+            <p>Casa</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="mobile-section">
+        <div class="mobile-section-title">
+          <h3>Recentes</h3>
+          <a href="#">Ver tudo</a>
+        </div>
+
+        <div class="mobile-transactions">
+          <article>
+            <span class="tx-icon income-icon">↑</span>
+            <div>
+              <strong>Projeto freelancer</strong>
+              <p>Receita • Serviços</p>
+            </div>
+            <b class="green">+R$ 1.200</b>
+          </article>
+
+          <article>
+            <span class="tx-icon expense-icon">↓</span>
+            <div>
+              <strong>Mercado</strong>
+              <p>Despesa • Alimentação</p>
+            </div>
+            <b class="red">-R$ 186,70</b>
+          </article>
+
+          <article>
+            <span class="tx-icon expense-icon">↓</span>
+            <div>
+              <strong>Transporte</strong>
+              <p>Despesa • Mobilidade</p>
+            </div>
+            <b class="red">-R$ 42,90</b>
+          </article>
+        </div>
+      </section>
+
+      <nav class="mobile-bottom-nav">
+        <a class="active" href="#"><span>⌂</span><small>Início</small></a>
+        <a href="#"><span>↕</span><small>Gastos</small></a>
+        <a href="#"><span>+</span><small>Novo</small></a>
+        <a href="#"><span>◎</span><small>Perfil</small></a>
+      </nav>
+    </section>
+  </main>
+</body>
+</html>
